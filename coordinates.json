@@ -1,0 +1,78 @@
+{
+    "1_cust_dropdown_open": {
+        "action": "click",
+        "id": "1_cust_dropdown_open",
+        "x": 442,
+        "y": 204
+    },
+    "2_cust_input_val": {
+        "action": "type",
+        "id": "2_cust_input_val",
+        "value": "n"
+    },
+    "3_cust_dropdown_close": {
+        "action": "click",
+        "id": "3_cust_dropdown_close",
+        "x": 886,
+        "y": 203
+    },
+    "4_btn_add_customer": {
+        "action": "click",
+        "id": "4_btn_add_customer",
+        "x": 430,
+        "y": 444
+    },
+    "5_checkbox_add_so": {
+        "action": "click",
+        "id": "5_checkbox_add_so",
+        "x": 921,
+        "y": 153
+    },
+    "6_checklist_confirm_so": {
+        "action": "click",
+        "id": "6_checklist_confirm_so",
+        "x": 980,
+        "y": 648
+    },
+    "7_pay_dropdown_open": {
+        "action": "click",
+        "id": "7_pay_dropdown_open",
+        "x": 1058,
+        "y": 308
+    },
+    "8_pay_input_val": {
+        "action": "type",
+        "id": "8_pay_input_val",
+        "value": "b"
+    },
+    "9_pay_dropdown_close": {
+        "action": "click",
+        "id": "9_pay_dropdown_close",
+        "x": 1033,
+        "y": 326
+    },
+    "10_date_field": {
+        "action": "click",
+        "id": "10_date_field",
+        "x": 355,
+        "y": 254
+    },
+    "11_item_row": {
+        "action": "click",
+        "id": "11_item_row",
+        "x": 1241,
+        "y": 539
+    },
+    "reset_click_surat_jalan": {
+        "action": "click",
+        "id": "reset_click_surat_jalan",
+        "x": 1251,
+        "y": 348
+    },
+    "reset_click_clear": {
+        "action": "click",
+        "id": "reset_click_clear",
+        "x": 453,
+        "y": 519
+    }
+}

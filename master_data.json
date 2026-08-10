@@ -1,0 +1,2423 @@
+{
+    "items": {
+        "AB-NO DRILL SYSTEM": {
+            "base_price": 180180.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "ALM SLIDE BAR BROWN @6,6M": {
+            "base_price": 22522.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                15.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - CHAIN CONTROL - DELUXE 8501": {
+            "base_price": 441441.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - CHAIN CONTROL - DELUXE 8508": {
+            "base_price": 441441.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - CHAIN CONTROL - DELUXE 8531": {
+            "base_price": 441441.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - CHAIN CONTROL - DELUXE 8602": {
+            "base_price": 441441.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - CHAIN CONTROL - MOTIVE 302": {
+            "base_price": 621622.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8501": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8502": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8505": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8508": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8522": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8531": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8601": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8602": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8603": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8607": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8608": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8609": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8615": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8622": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 8625": {
+            "base_price": 346847.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "": {
+            "base_price": 2252252.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - MOTIVE 301": {
+            "base_price": 504505.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - MOTIVE 701": {
+            "base_price": 504505.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - MOTIVE 702": {
+            "base_price": 504505.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - MOTIVE 703": {
+            "base_price": 504505.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - MOTIVE 706": {
+            "base_price": 504505.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM BLINDS 25MM - STICK + CORD - MOTIVE 708": {
+            "base_price": 504505.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ALUMUNIUM FOLDING DOOR BUKA 1 ARAH": {
+            "base_price": 3333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 601": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 602": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 603": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 605": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 606": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 607": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 608": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 615": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 622": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ALUMUNIUM BLINDS 25MM - STICK + CORD - DELUXE 625": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - BLACKOUT 01": {
+            "base_price": 112613.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - BLACKOUT 02": {
+            "base_price": 112613.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - BLACKOUT 03": {
+            "base_price": 112613.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - BLACKOUT 04": {
+            "base_price": 112613.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - DIMOUT 01": {
+            "base_price": 87387.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - DIMOUT 02": {
+            "base_price": 87387.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - DIMOUT 03": {
+            "base_price": 87387.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL - DIMOUT 04": {
+            "base_price": 87387.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL- SUNSCREEN 02": {
+            "base_price": 112613.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38 NON HEADRAIL- SUNSCREEN 05": {
+            "base_price": 112613.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - SUNSCREEN 01": {
+            "base_price": 150451.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - SUNSCREEN 02": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - SUNSCREEN 04": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - SUNSCREEN 05": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - BLACKOUT 01": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - BLACKOUT 02": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - BLACKOUT 03": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - BLACKOUT 04": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - BLACKOUT 05": {
+            "base_price": 150450.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - DIMOUT 01": {
+            "base_price": 131532.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - DIMOUT 02": {
+            "base_price": 131532.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - DIMOUT 03": {
+            "base_price": 131532.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW ROLLER BLINDS - CHAIN 38MM - DIMOUT 04": {
+            "base_price": 131532.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BCW VERTICAL BLINDS - BLACKOUT 01": {
+            "base_price": 279279.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW VERTICAL BLINDS - BLACKOUT 02": {
+            "base_price": 279279.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW VERTICAL BLINDS - BLACKOUT 03": {
+            "base_price": 279279.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW VERTICAL BLINDS - BLACKOUT 04": {
+            "base_price": 279279.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW VERTICAL BLINDS - DIMOUT 01": {
+            "base_price": 265766.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW VERTICAL BLINDS - DIMOUT 02": {
+            "base_price": 265766.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW VERTICAL BLINDS - DIMOUT 03": {
+            "base_price": 265766.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BCW VERTICAL BLINDS - SUNSCREEN 01": {
+            "base_price": 423424.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                15.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "BIAYA PACKING": {
+            "base_price": 180180.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": false,
+            "is_netto": true
+        },
+        "BIAYA PEMASANGAN PRODUK MANUAL": {
+            "base_price": 9910.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": false,
+            "is_netto": true
+        },
+        "BIAYA SERVICE": {
+            "base_price": 18018.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": false,
+            "is_netto": true
+        },
+        "BIAYA TRANSPORT": {
+            "base_price": 135135.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": false,
+            "is_netto": true
+        },
+        "BRACKET CEILING CLIP WHITE": {
+            "base_price": 3800.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "BRACKET SMALL VALANCE ZEBRA": {
+            "base_price": 5575.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "CLAIM BESAR FOR WIRE 4MM": {
+            "base_price": 27027.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "COLOR CARD BLACKOUT-COMPLETE SET": {
+            "base_price": 41441.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "DOUBLE BRACKET 38MM WHITE": {
+            "base_price": 270270.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "FD FIXING SMALL - WHITE @3M": {
+            "base_price": 33248.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "HOLLOW 1 3/4 X 3 INCH SILVER": {
+            "base_price": 83033.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "HOLLOW 1 X 2 INCH SILVER": {
+            "base_price": 32582.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "KOMPONEN TAMBAHAN": {
+            "base_price": 1300.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "LIST WPCL 03 @300CM": {
+            "base_price": 33784.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "MAGNETIC INSECT SCREEN - FIBER - SC-1 WHITE": {
+            "base_price": 432432.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MAGNETIC INSECT SCREEN - FIBER - SC-2 GREY": {
+            "base_price": 432432.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MAGNETIC INSECT SCREEN - FIBER - SC-3 BROWN": {
+            "base_price": 432432.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MAGNETIC INSECT SCREEN - FIBER - SC-4 BLACK": {
+            "base_price": 432432.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MAGNETIC INSECT SCREEN - PARABOLA - SC-5 WHITE": {
+            "base_price": 702703.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MAGNETIC INSECT SCREEN - PARABOLA - SC-6 GREY": {
+            "base_price": 702703.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MAGNETIC INSECT SCREEN - PARABOLA - SC-7 BROWN": {
+            "base_price": 702703.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MAGNETIC INSECT SCREEN - PARABOLA - SC-8 BLACK": {
+            "base_price": 351352.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "MECHANISM 38MM NO DRILL SYSTEM-WHITE": {
+            "base_price": 225225.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "PAD EYE": {
+            "base_price": 90090.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "PVC FOLDING DOOR @T-240 - BUKA 1 ARAH - BROWN": {
+            "base_price": 2342342.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                15.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "PVC FOLDING DOOR @T-240 - BUKA 1 ARAH - GREY": {
+            "base_price": 2342342.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                15.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "PVC FOLDING DOOR @T-240 - BUKA 1 ARAH - WHITE": {
+            "base_price": 2342342.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "PVC FOLDING DOOR @T-300 - BUKA 1 ARAH - BROWN": {
+            "base_price": 2972973.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                15.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "PVC FOLDING DOOR @T-300 - BUKA 1 ARAH - WHITE": {
+            "base_price": 2972973.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                15.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - BXA 02": {
+            "base_price": 702703.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - BXA 05": {
+            "base_price": 702703.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                40.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - CHM01": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - CHM02": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - CHM03": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - CHM04": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - DS01": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - DS05": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - DS07": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - DS15": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - KL 3901": {
+            "base_price": 603604.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - KL 3903": {
+            "base_price": 603604.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - KL 3909": {
+            "base_price": 603604.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - KL 3910": {
+            "base_price": 603604.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - KL 3911": {
+            "base_price": 603604.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - MD02": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - MD04": {
+            "base_price": 423423.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - SS 1101 - 2": {
+            "base_price": 540541.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - SS 1101 - 4": {
+            "base_price": 540541.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - SS 1101 - 6": {
+            "base_price": 540541.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - SS 2201 - 2": {
+            "base_price": 540541.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - SS 2201 - 3": {
+            "base_price": 540541.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS01": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS02": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS04": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS05": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS06": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS07": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS10": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS11": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS12": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS13": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 38MM - TS16": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - CHM 02": {
+            "base_price": 563063.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - CHM 03": {
+            "base_price": 563063.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - DS 05": {
+            "base_price": 563063.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - SS 1101-2": {
+            "base_price": 621622.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - SS 2201-2": {
+            "base_price": 621622.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - SS 3301-2": {
+            "base_price": 621622.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - TS05": {
+            "base_price": 576577.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - TS11": {
+            "base_price": 576577.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - CHAIN 50MM - TS12": {
+            "base_price": 576577.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - ONE TOUCH SELF RELEASED - KL 3909": {
+            "base_price": 720721.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - ONE TOUCH SELF RELEASED - KL 3911": {
+            "base_price": 720721.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - ONE TOUCH SELF RELEASED - SS 1101 - 2": {
+            "base_price": 693694.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - ONE TOUCH SELF RELEASED - TS12": {
+            "base_price": 648649.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS - ONE TOUCH SELF RELEASED - WL 03": {
+            "base_price": 882883.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS FABRIC - DS02": {
+            "base_price": 459459.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - 2201-2": {
+            "base_price": 342342.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - BXA04": {
+            "base_price": 468468.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - CHM01": {
+            "base_price": 270270.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - CHM02": {
+            "base_price": 270270.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - CHM03": {
+            "base_price": 270270.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - CHM04": {
+            "base_price": 270270.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - DS05": {
+            "base_price": 270270.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - DS06": {
+            "base_price": 270270.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - DS15": {
+            "base_price": 270270.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - TS01": {
+            "base_price": 315315.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - TS05": {
+            "base_price": 315315.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - TS06": {
+            "base_price": 315315.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - TS10": {
+            "base_price": 315315.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - TS11": {
+            "base_price": 315315.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - TS12": {
+            "base_price": 315315.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROLLER BLINDS NON HEAD RAIL38M - BR27MM - TS13": {
+            "base_price": 315315.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - BXA 02": {
+            "base_price": 738739.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - BXA 04": {
+            "base_price": 738739.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - CHM01": {
+            "base_price": 594595.0,
+            "default_discs": [
+                48.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - CHM03": {
+            "base_price": 594595.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - KL 3909": {
+            "base_price": 720721.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - TS01": {
+            "base_price": 693694.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - TS05": {
+            "base_price": 693694.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - TS06": {
+            "base_price": 693694.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN BARS - CHAIN - TS12": {
+            "base_price": 693694.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "ROMAN SHADE SEMI BLACKOUT - BY250 - 2021-3": {
+            "base_price": 477477.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN SHADE SEMI BLACKOUT - BY250 - DMG-20": {
+            "base_price": 477477.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ROMAN SHADE SEMI BLACKOUT - BY250 - P33 - 51A-1": {
+            "base_price": 477477.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "SAMPLE WARNA WD,WL & 33": {
+            "base_price": 41441.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "SCREEN PORT IS - BLACK": {
+            "base_price": 45045.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "SCREEN PORT IS - BROWN": {
+            "base_price": 45045.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "SCREEN PORT IS - GREY": {
+            "base_price": 45045.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "SCREEN PORT IS - WHITE": {
+            "base_price": 45045.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "STAINLESS STEEL WIRE 4MM": {
+            "base_price": 126126.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERASE BLINDS - DIMOUT - MH 01": {
+            "base_price": 810811.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - CHM01": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - CHM02": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - CHM03": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - DS03": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - DS05": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - DS07": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - DS08": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - DS14": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - KL 3909": {
+            "base_price": 585586.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - MD02": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - MD03": {
+            "base_price": 333333.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - TS01": {
+            "base_price": 396396.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - TS05": {
+            "base_price": 396396.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - TS11": {
+            "base_price": 396396.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "VERTICAL BLINDS 127MM - TS16": {
+            "base_price": 396396.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "WALL BRACKET FOR ALUMINIUM BLINDS": {
+            "base_price": 5333.0,
+            "default_discs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": true
+        },
+        "WIRE LOCK SPAN 6MM": {
+            "base_price": 189190.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "WOODEN BLINDS 25MM - STICK+CORD - STRING TAPE - BV 251": {
+            "base_price": 990991.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "WOODEN BLINDS 25MM - STICK+CORD - STRING TAPE - BV 253": {
+            "base_price": 990991.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "WOODEN BLINDS 25MM - STICK+CORD - STRING TAPE - BV 256": {
+            "base_price": 990991.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "WOODEN BLINDS 35MM- PULL CORD - STRING TAPE - BV 355": {
+            "base_price": 1036036.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - BLACKOUT - 2338-1": {
+            "base_price": 1171171.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - BLACKOUT - 2338-2": {
+            "base_price": 1171171.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - BLACKOUT - 2338-3": {
+            "base_price": 1171171.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - DIMOUT - 2309-1": {
+            "base_price": 585586.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - DIMOUT - 2309-2": {
+            "base_price": 585586.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - DIMOUT - 2309-3": {
+            "base_price": 585586.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - DIMOUT - 2309-4": {
+            "base_price": 585586.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - DIMOUT - 2309-5": {
+            "base_price": 585586.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - DIMOUT - 2309-6": {
+            "base_price": 585586.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - SEMI BLACKOUT - 2306-1": {
+            "base_price": 855856.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - SEMI BLACKOUT - 2306-2": {
+            "base_price": 855856.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - SEMI BLACKOUT - 2306-3": {
+            "base_price": 855856.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - SEMI BLACKOUT - 2328-1": {
+            "base_price": 990991.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - SEMI BLACKOUT - 2328-2": {
+            "base_price": 990991.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        },
+        "ZEBRA BLINDS - SEMI BLACKOUT - 2328-3": {
+            "base_price": 990991.0,
+            "default_discs": [
+                45.0,
+                10.0,
+                10.0,
+                0.0
+            ],
+            "price_validation": true,
+            "is_netto": false
+        }
+    },
+    "rules": {
+        "service_items": [
+            "BIAYA",
+            "ONGKOS",
+            "PACKING",
+            "SERVICE"
+        ],
+        "no_discount_items": [],
+        "conditional_pricing": []
+    }
+}

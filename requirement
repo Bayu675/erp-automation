@@ -1,0 +1,9 @@
+pyautogui
+opencv-python
+pytesseract
+pynput
+Pillow
+numpy
+pandas
+openpyxl
+flask

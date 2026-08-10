@@ -1,0 +1,34 @@
+# Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs & Debugging
+logs/
+debug_images/
+*.log
+
+# Backups
+backups/
+
+# Data Files (Opsional: Hapus tanda # kalau lu GAK MAU file ini masuk ke Git)
+ master_data.json
+ stores.json
+ coordinates.json
+ coordinates_phase2.json
+
+# Excel Reports
+*.xlsx
+*.csv
+
+# Repomix Output
+repomix-output.xml
+
+# OS generated files
+.DS_Store
+Thumbs.db

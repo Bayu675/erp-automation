@@ -1,0 +1,157 @@
+{
+    "table_area": {
+        "type": "box",
+        "left": 193,
+        "top": 300,
+        "width": 1016,
+        "height": 161,
+        "ocr_padding": 0
+    },
+    "anchor_item_name": {
+        "type": "point",
+        "x": 408,
+        "y": 311,
+        "ocr_padding": 0
+    },
+    "col_item_name": {
+        "type": "column",
+        "x_start": 195,
+        "x_end": 643,
+        "ocr_padding": 0
+    },
+    "col_m2": {
+        "type": "column",
+        "x_start": 650,
+        "x_end": 700,
+        "ocr_padding": 0
+    },
+    "col_qty": {
+        "type": "column",
+        "x_start": 704,
+        "x_end": 762,
+        "ocr_padding": 0
+    },
+    "col_price": {
+        "type": "column",
+        "x_start": 765,
+        "x_end": 877,
+        "ocr_padding": 0
+    },
+    "col_disc_row_1": {
+        "type": "column",
+        "x_start": 879,
+        "x_end": 922,
+        "ocr_padding": 0
+    },
+    "col_disc_row_2": {
+        "type": "column",
+        "x_start": 923,
+        "x_end": 967,
+        "ocr_padding": 0
+    },
+    "col_disc_row_3": {
+        "type": "column",
+        "x_start": 969,
+        "x_end": 1015,
+        "ocr_padding": 0
+    },
+    "col_disc_row_4": {
+        "type": "column",
+        "x_start": 1016,
+        "x_end": 1062,
+        "ocr_padding": 0
+    },
+    "col_amount": {
+        "type": "column",
+        "x_start": 1063,
+        "x_end": 1164,
+        "ocr_padding": 0
+    },
+    "col_line_no": {
+        "type": "column",
+        "x_start": 1165,
+        "x_end": 1195,
+        "ocr_padding": 0
+    },
+    "footer_disc_1": {
+        "type": "box",
+        "left": 723,
+        "top": 460,
+        "width": 42,
+        "height": 21,
+        "ocr_padding": 0
+    },
+    "footer_disc_2": {
+        "type": "box",
+        "left": 769,
+        "top": 461,
+        "width": 41,
+        "height": 20,
+        "ocr_padding": 0
+    },
+    "footer_disc_3": {
+        "type": "box",
+        "left": 815,
+        "top": 462,
+        "width": 38,
+        "height": 18,
+        "ocr_padding": 0
+    },
+    "footer_disc_4": {
+        "type": "box",
+        "left": 860,
+        "top": 462,
+        "width": 39,
+        "height": 18,
+        "ocr_padding": 0
+    },
+    "footer_ppn_pct": {
+        "type": "box",
+        "left": 861,
+        "top": 557,
+        "width": 38,
+        "height": 20,
+        "ocr_padding": 0
+    },
+    "footer_grand_total": {
+        "type": "box",
+        "left": 916,
+        "top": 582,
+        "width": 101,
+        "height": 19,
+        "ocr_padding": 0
+    },
+    "btn_action_1": {
+        "type": "point",
+        "x": 1250,
+        "y": 372,
+        "ocr_padding": 0
+    },
+    "save_hotkey": {
+        "type": "text",
+        "value": "f3",
+        "ocr_padding": 0
+    },
+    "btn_action_2": {
+        "type": "point",
+        "x": 686,
+        "y": 520,
+        "ocr_padding": 0
+    },
+    "error_so_box": {
+        "type": "box",
+        "left": 394,
+        "top": 300,
+        "width": 96,
+        "height": 18,
+        "ocr_padding": 0
+    },
+    "header_customer_name_box": {
+        "type": "box",
+        "left": 305,
+        "top": 194,
+        "width": 242,
+        "height": 18,
+        "ocr_padding": 0
+    }
+}
